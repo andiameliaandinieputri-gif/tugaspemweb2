@@ -1,0 +1,279 @@
+body {
+    background-color: rgb(149, 193, 244);
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar {
+    background-color: rgb(241, 212, 217);
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header b {
+    color: white;
+    font-size: 20px;
+    margin-left: 10px;
+}
+
+header a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 16px;
+}
+
+.foto1 {
+    width: 200px;
+    height: 200px;
+    position: absolute;
+    left: 60px;
+    top: 150px;
+    overflow: hidden;
+    border-radius: 30%;
+    border: 5px solid rgb(205, 176, 248);
+}
+.foto1 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.foto2 {
+    width: 200px;
+    height: 200px;
+    position: absolute;
+    left: 320px;
+    top: 100px;
+    overflow: hidden;
+    border-radius: 30%;
+    border: 5px solid rgb(205, 176, 248);
+}
+
+.foto2 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.foto3 {
+    width: 200px;
+    height: 200px;
+    position: absolute;
+    left: 580px;
+    top: 180px;
+    overflow: hidden;
+    border-radius: 30%;
+    border: 5px solid rgb(205, 176, 248);
+}
+
+.foto3 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.foto4 {
+    width: 200px;
+    height: 200px;
+    position: absolute;
+    left: 820px;
+    top: 80px;
+    overflow: hidden;
+    border-radius: 30%;
+    border: 5px solid rgb(205, 176, 248);
+}
+
+.foto4 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.foto5 {
+    width: 200px;
+    height: 200px;
+    position: absolute;
+    left: 100px;
+    top: 400px;
+    overflow: hidden;
+    border-radius: 30%;
+    border: 5px solid rgb(205, 176, 248);
+}
+
+.foto5 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.foto6 {
+    width: 200px;
+    height: 200px;
+    position: absolute;
+    left: 350px;
+    top: 360px;
+    overflow: hidden;
+    border-radius: 30%;
+    border: 5px solid rgb(205, 176, 248);
+}
+
+.foto6 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.foto7 {
+    width: 200px;
+    height: 200px;
+    position: absolute;
+    left: 600px;
+    top: 440px;
+    overflow: hidden;
+    border-radius: 30%;
+    border: 5px solid rgb(205, 176, 248);
+}
+
+.foto7 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.foto8 {
+    width: 200px;
+    height: 200px;
+    position: absolute;
+    left: 840px;
+    top: 350px;
+    overflow: hidden;
+    border-radius: 30%;
+    border: 5px solid rgb(205, 176, 248);
+}
+
+.foto8 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.foto9 {
+    width: 200px;
+    height: 200px;
+    position: absolute;
+    left: 50px;
+    top: 650px;
+    overflow: hidden;
+    border-radius: 30%;
+    border: 5px solid rgb(205, 176, 248);
+}
+
+.foto9 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.foto10 {
+    width: 200px;
+    height: 200px;
+    position: absolute;
+    left: 300px;
+    top: 680px;
+    overflow: hidden;
+    border-radius: 30%;
+    border: 5px solid rgb(205, 176, 248);
+}
+
+.foto10 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.foto11 {
+    width: 200px;
+    height: 200px;
+    position: absolute;
+    left: 550px;
+    top: 700px;
+    overflow: hidden;
+    border-radius: 30%;
+    border: 5px solid rgb(205, 176, 248);
+}
+
+.foto11 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.foto12 {
+    width: 200px;
+    height: 200px;
+    position: absolute;
+    left: 800px;
+    top: 620px;
+    overflow: hidden;
+    border-radius: 30%;
+    border: 5px solid rgb(205, 176, 248);
+}
+
+.foto13 {
+    width: 200px;
+    height: 200px;
+    position: absolute;
+    right: 250px;
+    top: 920px;
+    overflow: hidden;
+    border-radius: 30%;
+    border: 5px solid rgb(205, 176, 248);
+}
+
+.foto13 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.foto14 {
+    width: 200px;
+    height: 200px;
+    position: absolute;
+    right: 20px;
+    top: 920px;
+    overflow: hidden;
+    border-radius: 30%;
+    border: 5px solid rgb(205, 176, 248);
+}
+
+.foto14 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.main {
+    position: relative;
+    min-height: 1200px;
+    padding: 20px 40px;
+}
+
+.cerita {
+    position: relative;
+    margin-top: 1050px;
+    margin-left: 50px;
+    margin-right: 50px;
+    background: rgba(255, 255, 255, 0.6);
+    padding: 25px;
+    border-radius: 25px;
+    font-size: 16px;
+    line-height: 1.8;
+    color: #1a1a2e;
+    font-weight: 600;
+    backdrop-filter: blur(5px);
+}
